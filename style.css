@@ -29,17 +29,16 @@ a {
 }
 
 a:focus-visible,
-.table-scroll:focus-visible {
-  outline: 3px solid var(--dunkelblau);
-  outline-offset: 5px;
+button:focus-visible {
+  outline: 3px solid var(--sonnengelb);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px var(--dunkelblau);
 }
 
-.site-header a:focus-visible,
-.hero-button:focus-visible,
-.training a:focus-visible,
-.training .table-scroll:focus-visible,
-.site-footer a:focus-visible {
-  outline-color: var(--sonnengelb);
+.table-scroll:focus-visible {
+  outline: 3px solid var(--sonnengelb);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px var(--dunkelblau);
 }
 
 figure {
